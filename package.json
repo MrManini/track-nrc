@@ -1,0 +1,14 @@
+{
+  "name": "track-nrc",
+  "version": "1.0.0",
+  "description": "Tracks seat availability changes for specific NRCs at Uninorte's course lookup and sends ntfy.sh notifications.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.5"
+  }
+}

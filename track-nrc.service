@@ -1,0 +1,15 @@
+[Unit]
+Description=NRC seat availability tracker
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/track-nrc
+ExecStart=/usr/bin/node /opt/track-nrc/index.js
+Restart=on-failure
+RestartSec=15
+EnvironmentFile=/opt/track-nrc/.env
+User=nobody
+
+[Install]
+WantedBy=multi-user.target
